@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Georgia;
+}
+body{
+    margin:0;
+    width: 100%;
+    min-height: 100vh;
+    background: url(1.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    flex-direction: column;
+}
+header{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(60, 91, 54);
+    color: lightgoldenrodyellow;
+    display: flex;
+    align-items: center;
+    position: fixed;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navi ul a li{
+    list-style: none;
+    display:inline;
+    margin-right: 20px;
+    font-family:cursive;
+}
+.logo{
+    font-size: 40px;
+    font-family:cursive;
+    font-weight: bolder;
+    letter-spacing: 1px;
+    text-indent: -20px;
+}
+footer{
+    background-color: rgb(60, 91, 54);
+    color:lightgoldenrodyellow;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: auto;
+}
+a{
+    text-decoration: none;
+    color: burlywood;
+    font-size: medium;
+    font-weight: bold;
+}
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 40px;
+    margin-top: 13%;
+    margin-bottom: 60px;
+}
+.card{
+    
+    background-color:mistyrose;
+    width: 200px;
+    height: 265px;
+    margin-bottom: 80px;
+    border-radius:100px;
+}
+.card-image{
+    background-color: olivedrab;
+    height: 250px;
+    width: 185;
+    margin: 7.5px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+.item1{
+    background-image: url(t.jpeg);
+}
+.item2{
+    background-image: url(e.jpeg);
+}
+.item3{
+    background-image: url(k.jpeg);
+}
+.item4{
+    background-image: url(v.jpeg);
+}
+.item5{
+    background-image: url(c.jpeg);
+}
+.item6{
+    background-image: url(g.jpeg);
+}
+
+.card h2{  
+    text-align: center;
+    font-size: 25px;
+    font-weight: lighter;
+    color: coral;
+    margin-top: 20px;
+    font-family: 'Franklin Gothic Medium';
+}
+

@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Georgia;
+}
+body{
+    margin:0;
+    width: 100%;
+    min-height: 100vh;
+    background: url(1.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    flex-direction: column;
+}
+header{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(60, 91, 54);
+    color: lightgoldenrodyellow;
+    display: flex;
+    align-items: center;
+    position: fixed;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navi ul a li{
+    list-style: none;
+    display:inline;
+    margin-right: 20px;
+    font-family:cursive;
+}
+.logo{
+    font-size: 40px;
+    font-family:cursive;
+    font-weight: bolder;
+    letter-spacing: 1px;
+    text-indent: -20px;
+}
+footer{
+    background-color: rgb(60, 91, 54);
+    color: lightgoldenrodyellow;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: auto;
+}
+a{
+    text-decoration: none;
+    color: burlywood;
+    font-size: medium;
+    font-weight: bold;
+}
+.content{
+    color: goldenrod;
+    text-align:center;
+    margin-top: 100px;
+}
+.content h2{
+    font-size: 45px;
+    font-weight: bolder; 
+    font-family: monospace;
+    margin-top: 10px;
+    
+}
+.content h3{
+    font-size: 30px;
+    font-weight: bold; 
+    padding: 30px;
+    color: coral;
+    
+}
+.content p{
+    font-size: 20px;
+    margin-top: 10px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    margin-bottom: 10px;
+    color: lightgoldenrodyellow;
+    font-weight: bold;
+    text-align: center;
+
+}
+.image{
+    
+    height: 300px;
+    margin-left: 35%;
+    margin-right: 35%;
+    background-image: url(r.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-top: 20px;
+}
