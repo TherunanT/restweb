@@ -42,23 +42,26 @@ home.html
             <div class="container">
                 <h2 class="logo">FoodCraft</h2>
                 <div class="navi">
-                    <ul>
-                        <a href="home.html"><li>HOME</li></a>
-                        <a href="menu.html"><li>MENU</li></a>
-                        <a href="administration.html"><li>ADMINISTRATION</li></a>
-                        <a href="contact.html"><li>CONTACT US</li></a>
-                    </ul>
+                    <div class="hb1">
+                        <a href="home.html"><h1>HOME</h1></a>
+                    </div>
+                    <div class="hb2">
+                        <a href="menu.html"><h1>MENU</h1></a>
+                    </div>
+                    <div class="hb3">
+                        <a href="administration.html"><h1>ADMINISTRATION</h1></a>
+                    </div>
+                    <div class="hb4">
+                        <a href="contact.html"><h1>CONTACT US</h1></a>
+                    </div>        
                 </div>
             </div>
         </header>
         <div class="content">
             <h2>Welcome to FoodCraft</h2>
             <h3>"Eat Well, Waste Less."</h3>
-            <p>Discover a world of delicious flavours, freshly prepared dishes and unforgettable dining experiences.<br> 
-                Good food brings people together!</p>
         </div>
-        <div class="image">
-            
+        <div class="image">           
             
         </div>
         <footer>
@@ -73,66 +76,63 @@ home.css
 *{
     margin: 0;
     padding:0;
-    box-sizing: border-box;
-    font-family: Georgia;
 }
 body{
     margin:0;
     width: 100%;
-    min-height: 100vh;
-    background: url(1.jpeg);
+    height: 100%;
+    background-color: cyan;
     background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;
     display:flex;
     flex-direction: column;
 }
 header{
     width: 100%;
     height: 60px;
-    background-color: rgb(60, 91, 54);
+    background-color: green;
     color: lightgoldenrodyellow;
     display: flex;
     align-items: center;
     position: fixed;
 }
 .container{
-    width: 90%;
+    width: 95%;
     margin: 0 auto;
     display:flex;
     align-items: center;
     justify-content: space-between;
 }
-.navi ul a li{
-    list-style: none;
-    display:inline;
+.navi{
+    display: flex;
+    font-size: 10px;
+}
+.navi a h1{
     margin-right: 20px;
     font-family:cursive;
+    font-size: 25px;
+    color: beige;
 }
 .logo{
     font-size: 40px;
     font-family:cursive;
     font-weight: bolder;
     letter-spacing: 1px;
-    text-indent: -20px;
 }
 footer{
-    background-color: rgb(60, 91, 54);
-    color: lightgoldenrodyellow;
+    background-color: green;
+    color: white;
     text-align: center;
     padding: 10px 0;
     margin-top: auto;
 }
 a{
     text-decoration: none;
-    color: burlywood;
-    font-size: medium;
-    font-weight: bold;
 }
 .content{
-    color: goldenrod;
+    color: purple;
     text-align:center;
-    margin-top: 100px;
+    margin-top: 80px;
 }
 .content h2{
     font-size: 45px;
@@ -145,20 +145,10 @@ a{
     font-size: 30px;
     font-weight: bold; 
     padding: 30px;
-    color: coral;
+    color: crimson;
     
 }
-.content p{
-    font-size: 20px;
-    margin-top: 10px;
-    letter-spacing: 1px;
-    word-spacing: 2px;
-    margin-bottom: 10px;
-    color: lightgoldenrodyellow;
-    font-weight: bold;
-    text-align: center;
 
-}
 .image{
     
     height: 300px;
@@ -179,16 +169,22 @@ menu.html
     </head>
     <body>
         
-        <header>
+                <header>
             <div class="container">
                 <h2 class="logo">FoodCraft</h2>
                 <div class="navi">
-                    <ul>
-                        <a href="home.html"><li>HOME</li></a>
-                        <a href="menu.html"><li>MENU</li></a>
-                        <a href="administration.html"><li>ADMINISTRATION</li></a>
-                        <a href="contact.html"><li>CONTACT US</li></a>
-                    </ul>
+                    <div class="hb1">
+                        <a href="home.html"><h1>HOME</h1></a>
+                    </div>
+                    <div class="hb2">
+                        <a href="menu.html"><h1>MENU</h1></a>
+                    </div>
+                    <div class="hb3">
+                        <a href="administration.html"><h1>ADMINISTRATION</h1></a>
+                    </div>
+                    <div class="hb4">
+                        <a href="contact.html"><h1>CONTACT US</h1></a>
+                    </div>        
                 </div>
             </div>
         </header>
@@ -250,81 +246,74 @@ menu.css
 *{
     margin: 0;
     padding:0;
-    box-sizing: border-box;
     font-family: Georgia;
 }
 body{
     margin:0;
     width: 100%;
-    min-height: 100vh;
-    background: url(1.jpeg);
+    height: 100%;
+    background-color: cyan;
     background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;
     display:flex;
     flex-direction: column;
 }
 header{
     width: 100%;
     height: 60px;
-    background-color: rgb(60, 91, 54);
+    background-color: green;
     color: lightgoldenrodyellow;
     display: flex;
     align-items: center;
     position: fixed;
 }
 .container{
-    width: 90%;
+    width: 95%;
     margin: 0 auto;
     display:flex;
     align-items: center;
     justify-content: space-between;
 }
-.navi ul a li{
-    list-style: none;
-    display:inline;
+.navi{
+    display: flex;
+    font-size: 10px;
+}
+.navi a h1{
     margin-right: 20px;
     font-family:cursive;
+    font-size: 25px;
+    color: beige;
 }
 .logo{
     font-size: 40px;
     font-family:cursive;
     font-weight: bolder;
     letter-spacing: 1px;
-    text-indent: -20px;
 }
 footer{
-    background-color: rgb(60, 91, 54);
-    color: lightgoldenrodyellow;
+    background-color: green;
+    color: white;
     text-align: center;
     padding: 10px 0;
     margin-top: auto;
 }
 a{
     text-decoration: none;
-    color: burlywood;
-    font-size: medium;
-    font-weight: bold;
 }
 .container2{
-    max-width: 1100px;
+    width: 75%;
     margin: 25px auto 10px;
     display: flex;
     justify-content: space-between;   
     flex-wrap: wrap;
-    row-gap: 20px;
-    column-gap: 35px;
 }
 .card{
-    
-    background-color:lemonchiffon;
     width: 190px;
     height: 230px;
     margin: 5px;
-    border-radius:25px 0 25px 0;
+    padding: 8px 18px;
 }
 .card-image{
-    background-color: olivedrab;
     height: 160px;
     margin-bottom: 10px;
     background-size: cover;
@@ -334,44 +323,35 @@ a{
 .item1{
     background-image: url(2.jpeg);
     width: 170px;
-    margin: 10px;
 }
 .item2{
     background-image: url(3.jpeg);
     width: 170px;
-    margin: 10px;
 }
 .item3{
     background-image: url(4.jpeg);
     width: 170px;
-    margin: 10px;
 }
 .item4{
     background-image: url(5.jpeg);
     width: 170px;
-    margin: 10px;
 }
 .item5{
     background-image: url(6.jpeg);
     width: 170px;
-    margin: 10px;
 }
 .item6{
     background-image: url(8.jpeg);
     width: 170px;
-    margin: 10px;
 }
 .item7{
     background-image: url(9.jpeg);
     width: 170px;
-    margin: 10px;
 }
 .item8{
     background-image: url(11.jpeg);
     width: 170px;
-    margin: 10px;
 }
-
 .card h2{  
     margin-top: 0px;
     text-align: center;
@@ -386,22 +366,24 @@ a{
     font-weight: 600;
     font-size: 18px;
     font-family: 'Times New Roman';
-    color:darkgreen;
+    color: purple;
     
 }
-h1{
-    margin-top: 75px;
-    color: darksalmon;
+.recipes h1{
+    margin-top: 50px;
+    color: darkmagenta;
     text-align: center;
     font-family: 'Franklin Gothic Medium';
     font-size: 35px;
 }
 .text{
     margin-top: 8px;
-    color:lightcyan;
+    color: red;
     text-align: center;
     font-size: 20px;
+    font-weight: 800;
 }
+
 
 administration.html
 
@@ -412,16 +394,22 @@ administration.html
     </head>
     <body>
         
-        <header>
+                <header>
             <div class="container">
                 <h2 class="logo">FoodCraft</h2>
                 <div class="navi">
-                    <ul>
-                        <a href="home.html"><li>HOME</li></a>
-                        <a href="menu.html"><li>MENU</li></a>
-                        <a href="administration.html"><li>ADMINISTRATION</li></a>
-                        <a href="contact.html"><li>CONTACT US</li></a>
-                    </ul>
+                    <div class="hb1">
+                        <a href="home.html"><h1>HOME</h1></a>
+                    </div>
+                    <div class="hb2">
+                        <a href="menu.html"><h1>MENU</h1></a>
+                    </div>
+                    <div class="hb3">
+                        <a href="administration.html"><h1>ADMINISTRATION</h1></a>
+                    </div>
+                    <div class="hb4">
+                        <a href="contact.html"><h1>CONTACT US</h1></a>
+                    </div>        
                 </div>
             </div>
         </header>
@@ -441,7 +429,7 @@ administration.html
                 </div>
                 <div class="card">
                     <div class="card-image item4"></div>
-                    <h2>Cheif Vibe Officer</h2>
+                    <h2>Co Founder</h2>
                 </div>
                 <div class="card">
                     <div class="card-image item5"></div>
@@ -449,7 +437,7 @@ administration.html
                 </div>
                 <div class="card">
                     <div class="card-image item6"></div>
-                    <h2>Stress Manager</h2>
+                    <h2>Manager</h2>
                 </div>
             </div>
         </div>
@@ -459,93 +447,83 @@ administration.html
     </body>
 </html>
 
+
 administration.css
 
 *{
     margin: 0;
     padding:0;
-    box-sizing: border-box;
     font-family: Georgia;
 }
 body{
     margin:0;
     width: 100%;
-    min-height: 100vh;
-    background: url(1.jpeg);
+    height: 100%;
+    background-color: cyan;
     background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;
     display:flex;
     flex-direction: column;
 }
 header{
     width: 100%;
     height: 60px;
-    background-color: rgb(60, 91, 54);
+    background-color: green;
     color: lightgoldenrodyellow;
     display: flex;
     align-items: center;
     position: fixed;
 }
 .container{
-    width: 90%;
+    width: 95%;
     margin: 0 auto;
     display:flex;
     align-items: center;
     justify-content: space-between;
 }
-.navi ul a li{
-    list-style: none;
-    display:inline;
+.navi{
+    display: flex;
+    font-size: 10px;
+}
+.navi a h1{
     margin-right: 20px;
     font-family:cursive;
+    font-size: 25px;
+    color: beige;
 }
 .logo{
     font-size: 40px;
     font-family:cursive;
     font-weight: bolder;
     letter-spacing: 1px;
-    text-indent: -20px;
 }
 footer{
-    background-color: rgb(60, 91, 54);
-    color:lightgoldenrodyellow;
+    background-color: green;
+    color: white;
     text-align: center;
     padding: 10px 0;
     margin-top: auto;
 }
 a{
     text-decoration: none;
-    color: burlywood;
-    font-size: medium;
-    font-weight: bold;
 }
 .container2 {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    width: 100%;
-    gap: 40px;
     margin-top: 13%;
-    margin-bottom: 60px;
 }
 .card{
-    
-    background-color:mistyrose;
     width: 200px;
     height: 265px;
-    margin-bottom: 80px;
-    border-radius:100px;
+    padding: 10px 20px;
 }
 .card-image{
-    background-color: olivedrab;
     height: 250px;
-    width: 185;
-    margin: 7.5px;
+    width: 185px;
     background-size: cover;
     background-position: center;
-    border-radius: 100px;
 }
 .item1{
     background-image: url(t.jpeg);
@@ -570,10 +548,11 @@ a{
     text-align: center;
     font-size: 25px;
     font-weight: lighter;
-    color: coral;
+    color: red;
     margin-top: 20px;
     font-family: 'Franklin Gothic Medium';
 }
+
 
 contact.html
 
@@ -583,16 +562,22 @@ contact.html
         <link rel="stylesheet" href="contact.css">
     </head>
     <body>
-        <header>
+               <header>
             <div class="container">
                 <h2 class="logo">FoodCraft</h2>
                 <div class="navi">
-                    <ul>
-                        <a href="home.html"><li>HOME</li></a>
-                        <a href="menu.html"><li>MENU</li></a>
-                        <a href="administration.html"><li>ADMINISTRATION</li></a>
-                        <a href="contact.html"><li>CONTACT US</li></a>
-                    </ul>
+                    <div class="hb1">
+                        <a href="home.html"><h1>HOME</h1></a>
+                    </div>
+                    <div class="hb2">
+                        <a href="menu.html"><h1>MENU</h1></a>
+                    </div>
+                    <div class="hb3">
+                        <a href="administration.html"><h1>ADMINISTRATION</h1></a>
+                    </div>
+                    <div class="hb4">
+                        <a href="contact.html"><h1>CONTACT US</h1></a>
+                    </div>        
                 </div>
             </div>
         </header>
@@ -631,83 +616,81 @@ contact.css
 *{
     margin: 0;
     padding:0;
-    box-sizing: border-box;
     font-family: Georgia;
 }
 body{
     margin:0;
     width: 100%;
-    min-height: 100vh;
-    background: url(1.jpeg);
+    height: 100%;
+    background-color: cyan;
     background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;
     display:flex;
     flex-direction: column;
 }
 header{
     width: 100%;
     height: 60px;
-    background-color: rgb(60, 91, 54);
+    background-color: green;
     color: lightgoldenrodyellow;
     display: flex;
     align-items: center;
     position: fixed;
 }
 .container{
-    width: 90%;
+    width: 95%;
     margin: 0 auto;
     display:flex;
     align-items: center;
     justify-content: space-between;
-    color: antiquewhite;
 }
-.navi ul a li{
-    list-style: none;
-    display:inline;
+.navi{
+    display: flex;
+    font-size: 10px;
+}
+.navi a h1{
     margin-right: 20px;
     font-family:cursive;
+    font-size: 25px;
+    color: beige;
 }
 .logo{
     font-size: 40px;
     font-family:cursive;
     font-weight: bolder;
     letter-spacing: 1px;
-    text-indent: -20px;
 }
 footer{
-    background-color: rgb(60, 91, 54);
-    color: lightgoldenrodyellow;
+    background-color: green;
+    color: white;
     text-align: center;
     padding: 10px 0;
     margin-top: auto;
 }
 a{
     text-decoration: none;
-    color:burlywood;
-    font-size: medium;
-    font-weight: bold;
 }
 .content{
-    color:white;
+    color: purple;
     text-align:center;
     margin: 80px 0 10px 0;
-    color: khaki;
 }
 .container2{
-    color: beige;
     margin-left: 14%;
+    font-size: large;
 }
 .container2 h2{
     font-size: xx-large;
     padding: 15px 0 15px 0;
     font-family: 'Franklin Gothic Medium';
+    color: red;
 }
 .container2 p{
     padding: 2px;
     font-family: 'Franklin Gothic Medium';
     font-size: large;
     margin-bottom: 20px;
+    color: purple;
 }
 .content{
     text-align: center;
@@ -716,26 +699,21 @@ a{
 }
 .content h2{
     font-size: xx-large;
-
 }
 .content p{
-    font-size: larger;
+    font-size: x-large;
     padding: 20px;
 }
+
 ```
 
 
 ## OUTPUT:
 
-![alt text](image.png)
-
-![alt text](image-1.png)
-
-![alt text](image-2.png)
-
-![alt text](image-3.png)
-
-![alt text](image-4.png)
+![alt text](image-6.png)
+![alt text](image-7.png)
+![alt text](image-8.png)
+![alt text](image-9.png)
 
 
 ## RESULT:
